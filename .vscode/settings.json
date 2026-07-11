@@ -74,5 +74,7 @@
         "typeinfo": "cpp",
         "valarray": "cpp",
         "variant": "cpp"
-    }
+    },
+    "breadcrumbs.showPackages": true,
+    "java.templates.newFile.enabled": true
 }
